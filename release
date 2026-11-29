@@ -2,9 +2,9 @@
     "app":  "TimeTrackOverlay_desktop",
     "windows":  {
                     "stable":  {
-                                   "version":  "0.2.20",
-                                   "link":  "https://github.com/vasiliy1708/TimeTrackOverlay-desktop/releases/download/v0.2.20/TimeTrackOverlay_setup_v0.2.20_x64.exe",
-                                   "sha256":  "96814d282f0df5df01704dedf016b6a5b2039666cf6faf2f1b3b8737cc993eac"
+                                   "version":  "0.2.21",
+                                   "link":  "https://github.com/vasiliy1708/TimeTrackOverlay-desktop/releases/download/v0.2.21/TimeTrackOverlay_setup_v0.2.21_x64.exe",
+                                   "sha256":  "67ba0c546e7f41c6839c84b1b9113262d414fcffcec7faf89e4662da5d5ecfea"
                                }
                 }
 }
